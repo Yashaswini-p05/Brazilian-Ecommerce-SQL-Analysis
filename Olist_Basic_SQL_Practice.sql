@@ -76,7 +76,7 @@ GROUP BY customer_state
 HAVING COUNT(DISTINCT customer_unique_id) < 1000
 ORDER BY  unique_customers DESC;
 
---session 2 completed
+
 --Learned Group By,COUNT(DISTINCT..),ORDER BY ,TOP, WHERE,HAVING
---Date:03-07-2026
+
 
