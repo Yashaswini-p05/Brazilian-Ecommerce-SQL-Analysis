@@ -143,9 +143,8 @@ The dataset contains information related to:
 ```
 01_SQL_Joins.sql
 02_SQL_Date_Time_Functions.sql
-03_SQL_Null_Handling.sql
-04_SQL_Case_Statements.sql
-05_SQL_Aggregate_Functions.sql
+03_SQL_Null_Handling,Case statements.sql
+
 ```
 
 ---
