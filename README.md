@@ -1,41 +1,189 @@
-# Brazilian-Ecommerce-SQL-Analysis
-SQL analysis of the Brazilian E-commerce (Olist) dataset using SQL Server.
+# 🇧🇷 Brazilian E-commerce (Olist) SQL Analysis
 
-## Project Overview
+SQL analysis of the Brazilian E-commerce (Olist) dataset using Microsoft SQL Server.
 
-This project contains SQL queries written while analyzing the Brazilian E-commerce (Olist) dataset using Microsoft SQL Server.
+---
 
-## Dataset
+# 📌 Project Overview
+
+This repository contains SQL queries and business-oriented problem-solving exercises completed while analyzing the Brazilian E-commerce (Olist) dataset.
+
+The objective of this project is to strengthen SQL skills through real-world business scenarios commonly encountered by Data Analysts.
+
+---
+
+# 📂 Dataset
 
 - Brazilian E-commerce Public Dataset by Olist
 - Source: Kaggle
+- Database: Microsoft SQL Server
 
-## Skills Practiced
+The dataset contains information related to:
+
+- Customers
+- Orders
+- Payments
+- Products
+- Sellers
+- Delivery Information
+
+---
+
+# 🛠 SQL Concepts Covered
+
+## SQL Fundamentals
 
 - SELECT
-- COUNT()
-- COUNT(DISTINCT)
+- WHERE
 - DISTINCT
-- GROUP BY
 - ORDER BY
 - TOP
-- WHERE
+- GROUP BY
 - HAVING
 
-## Business Questions Solved
+---
 
-1. Total customer records
-2. Total unique customers
-3. Distinct customer states
-4. Unique customers by state
-5. Top 10 states with the highest number of unique customers
-6. Top 10 cities with the highest number of unique customers
-7. Customers from a selected state
-8. Customers from a selected city
-9. States with more than 5000 unique customers
-10. States with fewer than 1000 unique customers
+## SQL Joins
 
-## Tools Used
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- FULL JOIN
+- CROSS JOIN
+- SELF JOIN
 
-- Microsoft SQL Server
+---
+
+## Date & Time Functions
+
+- YEAR()
+- MONTH()
+- DAY()
+- DATENAME()
+- DATEPART()
+- DATEDIFF()
+- DATEADD()
+- CAST()
+- CONVERT()
+- FORMAT()
+
+---
+
+## NULL Handling
+
+- IS NULL
+- ISNULL()
+- COALESCE()
+- NULLIF()
+- Data Quality Checks
+
+---
+
+## CASE Statements
+
+- Business Rule Classification
+- Delivery Performance Categorization
+- Customer Segmentation
+
+---
+
+## Aggregate Functions
+
+- COUNT()
+- COUNT(DISTINCT)
+- SUM()
+- AVG()
+- MIN()
+- MAX()
+- Conditional Aggregation
+
+---
+
+# 📊 Business Problems Solved
+
+### Customer Analysis
+
+- Total customer records
+- Total unique customers
+- Customers by state
+- Customers by city
+- Top states with highest customer count
+- Top cities with highest customer count
+
+### Order Analysis
+
+- Orders by month
+- Orders by year
+- Monthly order trends
+
+### Delivery Analysis
+
+- Average delivery time
+- Delivery speed classification
+- Monthly delivery performance
+
+### Data Cleaning
+
+- Missing approval dates
+- Missing delivery dates
+- NULL handling
+- Data quality reports
+
+---
+
+# 💻 Tools Used
+
+- Microsoft SQL Server Express
 - SQL Server Management Studio (SSMS)
+
+---
+
+# 📁 Repository Structure
+
+```
+01_SQL_Joins.sql
+02_SQL_Date_Time_Functions.sql
+03_SQL_Null_Handling.sql
+04_SQL_Case_Statements.sql
+05_SQL_Aggregate_Functions.sql
+```
+
+---
+
+# 🚀 Current Progress
+
+✅ SQL Fundamentals
+
+✅ SQL Joins
+
+✅ Date & Time Functions
+
+✅ NULL Handling
+
+✅ CASE Statements
+
+✅ Aggregate Functions
+
+🔄 Next Topics
+
+- Window Functions
+- Common Table Expressions (CTEs)
+- Subqueries
+- Views
+- Stored Procedures
+
+---
+
+# 👩‍💻 Author
+
+**Yashaswini Polakonda**
+
+Final-year Electronics & Communication Engineering student transitioning into Data Analytics.
+
+Currently building hands-on projects in:
+
+- SQL
+- Python
+- Power BI
+- Statistics
+- Artificial Intelligence
