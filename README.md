@@ -1,14 +1,14 @@
-# 🇧🇷 Brazilian E-commerce (Olist) SQL Analysis
+# 🇧🇷 Brazilian E-commerce (Olist) End-to-End Analysis:SQL & Power BI
 
-SQL analysis of the Brazilian E-commerce (Olist) dataset using Microsoft SQL Server.
+An end-to-end data analytics project examining public transactional data from Olist Store using Microsoft SQL Server for data modeling and Power BI for executive and customer behavior intelligence.
 
 ---
 
 # 📌 Project Overview
 
-This repository contains SQL queries and business-oriented problem-solving exercises completed while analyzing the Brazilian E-commerce (Olist) dataset.
+This repository showcases a complete data workflow—starting from raw data extraction and transformation using **SQL**, to building a polished, executive-ready reporting suite using **Power BI**. 
 
-The objective of this project is to strengthen SQL skills through real-world business scenarios commonly encountered by Data Analysts.
+The objective of this project is to solve real-world e-commerce business problems through rigorous data querying, cleaning, and visualization.
 
 ---
 
