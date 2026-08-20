@@ -12,6 +12,18 @@ The objective of this project is to strengthen SQL skills through real-world bus
 
 ---
 
+# 📈 Power BI Executive & Customer Insights Dashboards
+
+Building on top of the SQL data model, I designed and developed interactive business intelligence dashboards in Power BI to translate transactional data into executive-level insights.
+
+### 1. Executive Summary Dashboard
+* **Core Metrics:** Tracks total revenue (16.01M), total orders, total customers, and average review scores.
+* **Visual Breakdown:** Features dynamic revenue trends over time, top product categories, payment type distribution, and a geographic state-level distribution map.
+
+### 2. Customer Insights Dashboard
+* **Core Metrics:** Analyzes customer growth trajectory, top 10 cities by revenue, top customers by revenue, and average review scores broken down by state.
+* **Design Approach:** Built using a modern professional color palette, structured container card layouts, and custom typography/alignment for optimal executive readability.
+---
 # 📂 Dataset
 
 - Brazilian E-commerce Public Dataset by Olist
